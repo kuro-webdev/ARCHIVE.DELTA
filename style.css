@@ -32,9 +32,7 @@ body {
 	}
 
 .button:hover { 
-							
-							background: white;
-							color: #000000;
+							border: 2px dotted white;
 						}
 
 .logo-container {
