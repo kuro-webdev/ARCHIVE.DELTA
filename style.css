@@ -34,7 +34,8 @@ body {
 						font-weight: bold;
 						transition-duration: 0.4s;
 						position: fixed;
-						left: 0px;
+						left: 10px;
+						top: 10px;
 						filter:drop-shadow(10px 5px 4px #11031a)
 						display: flex;
     					gap: 1rem;
