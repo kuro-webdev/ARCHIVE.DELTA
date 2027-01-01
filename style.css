@@ -20,19 +20,8 @@ body {
 }
 
     .button {
-						background: black;
- 						border: 2px solid white;
-						border-radius: 12px;
-  						color: #ffffff;
-  						padding: 19px 36px;
- 		 				text-align: center;
-  						text-decoration: none;
- 	 					display: inline-block;
-  						font-size: 16px;
   						margin: 4px 2px;
   						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
-						font-weight: bold;
-						transition-duration: 0.4s;
 						position: fixed;
 						left: 10px;
 						top: 10px;
@@ -46,7 +35,6 @@ body {
 							
 							background: white;
 							color: #000000;
-							border: 2px dashed #000000;
 						}
 
 .logo-container {
