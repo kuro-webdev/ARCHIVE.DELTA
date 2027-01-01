@@ -1,0 +1,42 @@
+ @media (max-width: 768px) {
+  
+
+  body, .main-container, section {
+    position: static !important;
+    display: flex;
+    flex-direction: column;
+    width: 100% !important;
+    height: auto !important; 
+    padding: 20px;     
+  }
+    }
+    
+body {
+  background-image: url("blurred.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  cursor: url('knight-normal.gif'), default;
+}
+
+    .button {
+						background: black;
+ 						border: 2px solid white;
+						border-radius: 12px;
+  						color: #ffffff;
+  						padding: 19px 36px;
+ 		 				text-align: center;
+  						text-decoration: none;
+ 	 					display: inline-block;
+  						font-size: 16px;
+  						margin: 4px 2px;
+  						cursor: url("LINK_SELECT_page_13_32x32.png"), auto;
+						font-weight: bold;
+						transition-duration: 0.4s;
+						position: absolute;
+						top: 0px;
+						left: 70px;
+						filter:drop-shadow(10px 5px 4px #11031a)
+						display: flex;
+    					gap: 1rem;
+   						flex-wrap: wrap;
