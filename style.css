@@ -55,6 +55,8 @@ body {
   align-items: flex-start; 
   width: 100%;
   padding-top: 20px;
+  position: relative;
+  left: 100px
 }
 
 .top-logo {
