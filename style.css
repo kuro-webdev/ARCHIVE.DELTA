@@ -41,3 +41,10 @@ body {
     					gap: 1rem;
    						flex-wrap: wrap;
 	}
+
+.button:hover { 
+							
+							background: white;
+							color: #000000;
+							border: 2px dotted #c10005;
+						}
