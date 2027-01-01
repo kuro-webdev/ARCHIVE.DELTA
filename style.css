@@ -53,14 +53,13 @@ body {
   display: flex;
   justify-content: center; 
   align-items: flex-start; 
-  width: 750px;
+  width: 100%;
   padding-top: 20px;
   position: relative;
   left: 450px;
 }
 
 .top-logo {
-  max-width: 1000px;      
-  width: 90%;             
+  max-width: 1000px;           
   height: auto;            /
 }
