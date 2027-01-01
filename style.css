@@ -1,4 +1,21 @@
  @media (max-width: 768px) {
+	 
+ 	 .button {
+  		position: relative;
+        display: block;
+		cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+
+        margin: 15px auto;
+        left: auto;
+        top: auto;
+	}
+
+	.button:hover { 
+							border: 2px dotted white;
+
    .button2 {
   		position: relative;
         display: block;
