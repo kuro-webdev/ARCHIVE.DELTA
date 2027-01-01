@@ -33,7 +33,8 @@ body {
   						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
 						font-weight: bold;
 						transition-duration: 0.4s;
-					
+						position: fixed;
+						left: 0px;
 						filter:drop-shadow(10px 5px 4px #11031a)
 						display: flex;
     					gap: 1rem;
@@ -44,5 +45,5 @@ body {
 							
 							background: white;
 							color: #000000;
-							border: 2px dotted #c10005;
+							border: 2px dashed #000000;
 						}
