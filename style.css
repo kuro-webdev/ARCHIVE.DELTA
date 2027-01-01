@@ -35,7 +35,7 @@ body {
 						transition-duration: 0.4s;
 						position: absolute;
 						top: 0px;
-						left: 70px;
+						left: 0px;
 						filter:drop-shadow(10px 5px 4px #11031a)
 						display: flex;
     					gap: 1rem;
