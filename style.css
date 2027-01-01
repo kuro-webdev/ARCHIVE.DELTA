@@ -50,9 +50,6 @@ body {
 						}
 
 .logo-container {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
   width: 100%;
   padding-top: 20px;
 }
@@ -61,5 +58,8 @@ body {
   max-width: 1000px;           
   height: auto;
   filter: drop-shadow(10px 10px 4px #11031a);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
   
 }
