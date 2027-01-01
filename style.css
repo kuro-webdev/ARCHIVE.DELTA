@@ -48,3 +48,18 @@ body {
 							color: #000000;
 							border: 2px dashed #000000;
 						}
+
+
+.logo-container {
+  display: flex;
+  justify-content: center; 
+  align-items: flex-start; 
+  width: 100%;
+  padding-top: 20px;       
+}
+
+.top-logo {
+  max-width: 500px;      
+  width: 90%;             
+  height: auto;            /
+}
