@@ -1,13 +1,69 @@
  @media (max-width: 768px) {
+   .button2 {
+  		position: relative;
+        display: block;
+		cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+
+        margin: 15px auto;
+        left: auto;
+        top: auto;
+	}
+
+.button2:hover { 
+							border: 2px dotted white;
+						}
+
+.button3 {
+  		position: relative;
+        display: block;
+		cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+
+        margin: 15px auto;
+        left: auto;
+        top: auto;
+	}
+
+.button3:hover { 
+							border: 2px dotted white;
+						}
+
+.button4 {
+  		position: relative;
+        display: block;
+		cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+
+        margin: 15px auto;
+        left: auto;
+        top: auto;
+	}
+
+.button4:hover { 
+							border: 2px dotted white;
+						}
+		archive-logo {
+        display: block;
+        max-width: 90%;
+        height: auto;
+        margin: 20px auto;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow-x: hidden;
+    }
+
   
-  body, .main-container, section {
-    position: static !important;
-    display: flex;
-    flex-direction: column;
-    width: 100% !important;
-    height: auto !important; 
-    padding: 20px;     
-  }
     }
     
 body {
@@ -93,7 +149,7 @@ body {
 	top: 40px;
 }
 
-.top-logo {
+.archive-logo {
     display: block;
     width: 100%;
     max-width: 1000px;
