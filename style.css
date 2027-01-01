@@ -54,7 +54,9 @@ body {
   justify-content: center; 
   align-items: flex-start; 
   width: 100%;
-  padding-top: 20px;       
+  padding-top: 20px;#
+  position: relative;
+  left: 450px;
 }
 
 .top-logo {
