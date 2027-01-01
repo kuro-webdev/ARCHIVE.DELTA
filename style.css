@@ -1,6 +1,5 @@
  @media (max-width: 768px) {
   
-
   body, .main-container, section {
     position: static !important;
     display: flex;
