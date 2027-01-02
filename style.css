@@ -12,9 +12,8 @@
         		margin: 15px auto;
         		left: auto;
         		top: auto;
-    }
-
-}
+	}
+	
     .button:hover,
     .button2:hover,
     .button3:hover,
@@ -41,7 +40,6 @@ body {
     overflow-x: hidden;
     background-attachment: scroll;
 	}
-	
 }
     
 body {
