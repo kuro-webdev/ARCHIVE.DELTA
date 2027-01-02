@@ -25,7 +25,40 @@
     filter: drop-shadow(10px 10px 4px #11031a);
 }
 
+.button3 {
+  						margin: 4px 2px;
+  						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+						position: fixed;
+						left: 675px;
+						top: 600px;
+						filter:drop-shadow(10px 5px 4px #11031a);
+						display: flex;
+    					gap: 1rem;
+   						flex-wrap: wrap;
+	}
+
+.button3:hover { 
+							border: 2px dotted white;
+						}
+
 @media (max-width: 768px) {
+
+    .button3 {
+        position: relative;
+        display: block;
+
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+
+        margin: 15px auto;
+        left: auto;
+        top: auto;
+    }
+
+    .button3:hover {
+        border: 2px dotted white;
+    }
 
     .archive-logo {
         display: block;
