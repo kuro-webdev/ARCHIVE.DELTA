@@ -4,16 +4,19 @@
     .button2,
     .button3,
     .button4 {
-    			position: relative;
-       			display: block;
-        		width: 90%;
-        		max-width: 400px;
-        		height: auto;
-        		margin: 15px auto;
-        		left: auto;
-        		top: auto;
-	}
-	
+        position: relative;
+        display: block;
+        cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+
+        width: 90%;
+        max-width: 400px;
+        height: auto;
+
+        margin: 15px auto;
+        left: auto;
+        top: auto;
+    }
+
     .button:hover,
     .button2:hover,
     .button3:hover,
@@ -33,13 +36,17 @@
         top: auto;
     }
 
-body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    overflow-x: hidden;
-    background-attachment: scroll;
-	}
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow-x: hidden;
+        background-image: url("made-a-chapter-4-themed-desktop-wallpaper-2-variants-v0-v37cc2hlr7bg1.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: scroll;
+        cursor: url("knight-normal.gif"), default;
+   	}
 }
     
 body {
@@ -111,7 +118,6 @@ body {
     					gap: 1rem;
    						flex-wrap: wrap;
 	}
-
 
 .button4:hover { 
 							border: 2px dotted white;
