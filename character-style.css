@@ -6,6 +6,15 @@
     cursor: url("knight-normal.gif"), default;
 }
 
+@font-face {
+  font-family: myFont;
+  src: url(deltarune\ \(3\).ttf); 
+}
+
+h1 {
+  font-family: myFont; 
+}
+
 .logo-container {
     width: 100%;
     display: flex;
@@ -25,11 +34,44 @@
     filter: drop-shadow(10px 10px 4px #11031a);
 }
 
+.button {
+  						margin: 4px 2px;
+  						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+						position: fixed;
+						left: 540px;
+						top: 600px;
+						filter:drop-shadow(10px 5px 4px #11031a);
+						display: flex;
+    					gap: 1rem;
+   						flex-wrap: wrap;
+	}
+
+.button:hover { 
+							border: 2px dotted white;
+						}
+
+.button2 {
+  						margin: 4px 2px;
+  						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+						position: fixed;
+						left: 765px;
+						top: 585px;
+						filter:drop-shadow(10px 5px 4px #11031a);
+						display: flex;
+    					gap: 1rem;
+   						flex-wrap: wrap;
+	}
+
+.button2:hover { 
+							border: 2px dotted white;
+						}
+
+                        
 .button3 {
   						margin: 4px 2px;
   						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
 						position: fixed;
-						left: 675px;
+						left: 990px;
 						top: 600px;
 						filter:drop-shadow(10px 5px 4px #11031a);
 						display: flex;
@@ -41,22 +83,67 @@
 							border: 2px dotted white;
 						}
 
+  .button4 {
+  						margin: 4px 2px;
+  						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+						position: fixed;
+						left: 1215px;
+						top: 580px;
+						filter:drop-shadow(10px 5px 4px #11031a);
+						display: flex;
+    					gap: 1rem;
+   						flex-wrap: wrap;
+	}
+
+.button4:hover { 
+							border: 2px dotted white;
+						}
+                        
+ .button5 {
+  						margin: 4px 2px;
+  						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+						position: fixed;
+						left: 50px;
+						top: 600px;
+						filter:drop-shadow(10px 5px 4px #11031a);
+						display: flex;
+    					gap: 1rem;
+   						flex-wrap: wrap;
+	}
+
+.button5:hover { 
+							border: 2px dotted white;
+						}                        
+
+.neon {
+    -webkit-box-shadow:0px 0px 105px 1px rgba(224,224,224,0.35);
+    -moz-box-shadow: 0px 0px 105px 1px rgba(224,224,224,0.35);
+    box-shadow: 0px 0px 105px 1px rgba(224,224,224,0.35);
+}
+
 @media (max-width: 768px) {
 
-    .button3 {
-        position: relative;
-        display: block;
+    .button,
+    .button2,
+    .button3,
+    .button4,
+    .button5 {
 
-        width: 90%;
+        position: static;
+        display: block;
+        width: 85%;
         max-width: 400px;
         height: auto;
-
-        margin: 15px auto;
-        left: auto;
-        top: auto;
+        margin: 20px auto;
+        cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
+        filter: drop-shadow(10px 5px 4px #11031a);
     }
 
-    .button3:hover {
+    .button:hover,
+    .button2:hover,
+    .button3:hover,
+    .button4:hover,
+    .button5:hover {
         border: 2px dotted white;
     }
 
