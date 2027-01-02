@@ -1,19 +1,20 @@
 @media (max-width: 768px) {
 
-.button,
-.button2,
-.button3,
-.button4 {
-			position: relative !important;
-    		display: block;
-    		width: 90%;
-    		max-width: 400px;
-    		height: auto;
-    		margin: 15px auto;
-    		left: auto !important;
-    		top: auto !important;
-}
+    .button,
+    .button2,
+    .button3,
+    .button4 {
+    			position: relative;
+       			display: block;
+        		width: 90%;
+        		max-width: 400px;
+        		height: auto;
+        		margin: 15px auto;
+        		left: auto;
+        		top: auto;
+    }
 
+}
     .button:hover,
     .button2:hover,
     .button3:hover,
