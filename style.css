@@ -46,24 +46,16 @@
         background-position: center;
         background-attachment: scroll;
         cursor: url("knight-normal.gif"), default;
-    }
-
+   	}
 }
-
-}
-
-  
-    }
-
     
 body {
-  background-image: url("made-a-chapter-4-themed-desktop-wallpaper-2-variants-v0-v37cc2hlr7bg1.png");
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  cursor: url('knight-normal.gif'), default;
+	background-image: url("made-a-chapter-4-themed-desktop-wallpaper-2-variants-v0-v37cc2hlr7bg1.png");
+	background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    cursor: url("knight-normal.gif"), default;
 }
-
 
 
 
@@ -80,14 +72,15 @@ body {
 	}
 
 .button:hover { 
-							border: 2px dotted white;
+						border: 2px dotted white;
+	
 						}
 .button2 {
   						margin: 4px 2px;
   						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
 						position: fixed;
-						left: 900px;
-						top: 10px;
+						left: 175px;
+						top: 600px;
 						filter:drop-shadow(10px 5px 4px #11031a);
 						display: flex;
     					gap: 1rem;
@@ -102,8 +95,8 @@ body {
   						margin: 4px 2px;
   						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
 						position: fixed;
-						left: 1200px;
-						top: 10px;
+						left: 675px;
+						top: 600px;
 						filter:drop-shadow(10px 5px 4px #11031a);
 						display: flex;
     					gap: 1rem;
@@ -118,7 +111,7 @@ body {
   						margin: 4px 2px;
   						cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
 						position: fixed;
-						left: 1500px;
+						left: 1175px;
 						top: 10px;
 						filter:drop-shadow(10px 5px 4px #11031a);
 						display: flex;
