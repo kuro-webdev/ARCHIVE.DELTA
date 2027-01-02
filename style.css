@@ -6,7 +6,6 @@
     .button4 {
         position: relative;
         display: block;
-        cursor: url("knight-pen-ezgif.com-ani-to-gif-converter.gif"), auto;
 
         width: 90%;
         max-width: 400px;
@@ -45,7 +44,6 @@
         background-size: cover;
         background-position: center;
         background-attachment: scroll;
-        cursor: url("knight-normal.gif"), default;
    	}
 }
     
